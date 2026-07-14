@@ -1,0 +1,17 @@
+{
+  "name": "bloomwire",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BLOOMWIRE — an agent-ready storefront. Demonstrates WebMCP, Universal Commerce Protocol, auth.md, Agent Skills, SSR, and agent-first discovery, with live visual telemetry of every agent action.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
